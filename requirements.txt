@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+sortedcontainers
+zstandard
+protobuf
+databento
+lightgbm
+pytest
